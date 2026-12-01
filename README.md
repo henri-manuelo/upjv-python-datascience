@@ -18,6 +18,9 @@ Python & Data Science réalisés sur Google Colab.
 | TD3 | Les bases de Python | :x: |
 | [TD4](td04_enonce.ipynb) | Fonctions et NumPy | :white_check_mark: |
 | [TD5](td05_enonce.ipynd) | Matplotlib, dictionnaires et Pandas| :white_check_mark: |
+| [TD7](td07_enonce.ipynb) |Étude de cas et mini-projet 1| :white_check_mark: |
+
+
 
 ## Crédits
 
